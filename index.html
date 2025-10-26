@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TerraScuola Voyages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">TerraScuola Voyages</span>
+            </div>
+            <nav class="main-nav" aria-label="Navigation principale">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+                <ul id="nav-menu" class="nav-links">
+                    <li><a href="#valeurs">Nos valeurs</a></li>
+                    <li><a href="#temoignages">Témoignages</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Des voyages scolaires durables au cœur de l’Italie</h1>
+                    <p>Nous imaginons des expériences pédagogiques responsables, en immersion avec les communautés locales, pour former des citoyens du monde engagés.</p>
+                    <div class="hero-actions">
+                        <a class="btn primary" href="#contact">Construire mon voyage</a>
+                        <a class="btn ghost" href="#valeurs">Découvrir notre approche</a>
+                    </div>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="hero-card">
+                        <span class="card-badge">Italie 2025</span>
+                        <h2>Immersion solidaire en Toscane</h2>
+                        <p>5 jours d’ateliers ODD, rencontres associatives, slow travel &amp; gastronomie locale.</p>
+                    </div>
+                    <div class="hero-image"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="valeurs" class="values">
+            <div class="container">
+                <h2>Nos valeurs</h2>
+                <div class="values-grid">
+                    <article class="value-card">
+                        <h3>Alignés sur les ODD</h3>
+                        <p>Chaque itinéraire est construit autour des Objectifs de Développement Durable pour sensibiliser les élèves aux enjeux climatiques et sociaux.</p>
+                    </article>
+                    <article class="value-card">
+                        <h3>Immersion solidaire</h3>
+                        <p>Nous collaborons avec des coopératives locales pour créer des rencontres authentiques et solidaires, loin du tourisme de masse.</p>
+                    </article>
+                    <article class="value-card">
+                        <h3>Pédagogie active</h3>
+                        <p>Ateliers participatifs, enquêtes de terrain et défis collectifs pour apprendre par l’action et développer l’esprit critique.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="temoignages" class="testimonials">
+            <div class="container">
+                <h2>Ils nous font confiance</h2>
+                <div class="testimonials-grid">
+                    <figure class="testimonial-card">
+                        <blockquote>
+                            « Une aventure humaine incroyable pour nos lycéens : ils reviennent engagés et éclairés sur les ODD. »
+                        </blockquote>
+                        <figcaption>— Claire, professeure d’Histoire-Géographie</figcaption>
+                    </figure>
+                    <figure class="testimonial-card">
+                        <blockquote>
+                            « Organisation impeccable et partenaires locaux inspirants. Une immersion solidaire inoubliable. »
+                        </blockquote>
+                        <figcaption>— Luca, coordinateur pédagogique</figcaption>
+                    </figure>
+                    <figure class="testimonial-card">
+                        <blockquote>
+                            « Un séjour qui redonne du sens aux voyages scolaires : écologique, responsable et enthousiasmant. »
+                        </blockquote>
+                        <figcaption>— Sophie, cheffe d’établissement</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <h3>Contact</h3>
+                <p>Email : <a href="mailto:hello@terrascuola.it">hello@terrascuola.it</a></p>
+                <p>Téléphone : +39 02 1234 5678</p>
+            </div>
+            <div>
+                <h3>Nous suivre</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Adresse</h3>
+                <p>Via dei Sostenibili 42<br>20100 Milan, Italie</p>
+            </div>
+        </div>
+        <p class="footer-note">© 2024 TerraScuola Voyages — Agence de voyages scolaires durables.</p>
+    </footer>
+
+    <script>
+        const toggle = document.querySelector('.nav-toggle');
+        const menu = document.getElementById('nav-menu');
+        toggle.addEventListener('click', () => {
+            const expanded = toggle.getAttribute('aria-expanded') === 'true' || false;
+            toggle.setAttribute('aria-expanded', !expanded);
+            menu.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>
